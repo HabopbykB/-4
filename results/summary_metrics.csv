@@ -1,0 +1,37 @@
+﻿task,model,val_accuracy,accuracy,macro_f1,hamming_accuracy,balanced_accuracy,parameters,hyperparameters,seconds
+binary,KNN,0.7818,0.7854,0.5619678348041498,,0.7506315789473684,,"{""n_neighbors"": 7, ""weights"": ""distance""}",
+binary,SVM,0.8075,0.8084,0.5910867148000571,,0.8015789473684211,,"{""C"": 1, ""gamma"": ""scale""}",
+binary,DecisionTree,0.6539,0.6592,0.47589069515902016,,0.6681052631578948,,"{""max_depth"": 8, ""min_samples_leaf"": 5}",
+binary,RandomForest,0.8041,0.8025,0.5746489847280464,,0.7567894736842105,,"{""max_depth"": 12, ""n_estimators"": 120}",
+binary,Bagging,0.7946,0.7928,0.5671755278703866,,0.7526315789473684,,"{""max_samples"": 1.0, ""n_estimators"": 60}",
+binary,GradientBoosting,0.7942,0.7957,0.5761691378481562,,0.7787894736842105,,"{""learning_rate"": 0.1, ""max_iter"": 120, ""max_leaf_nodes"": 15}",
+binary,CNN_SingleConv,0.8566,0.859,0.6097203006559799,,0.7353684210526316,524801,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 3}",
+binary,CNN_MultiConv,0.8235,0.8217,0.5728042949388857,,0.7091052631578947,89249,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 2}",
+binary,CNN_Pool_BN,0.8695,0.868,0.631035545700105,,0.7723157894736843,89473,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 20}",
+multiclass_cat,KNN,0.7033333333333334,0.6733333333333333,0.6624986319997951,,0.6733333333333333,,"{""n_neighbors"": 3, ""weights"": ""uniform""}",
+multiclass_cat,SVM,0.75,0.6633333333333333,0.6599594619495117,,0.6633333333333332,,"{""C"": 10, ""gamma"": 0.001}",
+multiclass_cat,DecisionTree,0.64,0.5433333333333333,0.5444513936179558,,0.5433333333333333,,"{""max_depth"": 8, ""min_samples_leaf"": 5}",
+multiclass_cat,RandomForest,0.75,0.71,0.7081868736029996,,0.71,,"{""max_depth"": null, ""n_estimators"": 60}",
+multiclass_cat,Bagging,0.7166666666666667,0.68,0.6808051811657623,,0.68,,"{""max_samples"": 0.7, ""n_estimators"": 30}",
+multiclass_cat,GradientBoosting,0.7566666666666667,0.7166666666666667,0.7150415159687045,,0.7166666666666667,,"{""learning_rate"": 0.1, ""max_iter"": 120, ""max_leaf_nodes"": 15}",
+multiclass_cat,CNN_SingleConv,0.7566666666666667,0.6966666666666667,0.6960784313725489,,0.6966666666666667,524867,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 20}",
+multiclass_cat,CNN_MultiConv,0.73,0.69,0.6916902504386281,,0.6900000000000001,89379,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 17}",
+multiclass_cat,CNN_Pool_BN,0.7666666666666667,0.73,0.7290346761431467,,0.73,89603,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 12}",
+multiclass_onehot,KNN,0.7033333333333334,0.6733333333333333,0.6624986319997951,,0.6733333333333333,,"{""n_neighbors"": 3, ""weights"": ""uniform""}",
+multiclass_onehot,SVM,0.7633333333333333,0.6966666666666667,0.6948134092346616,,0.6966666666666667,,"{""C"": 10, ""gamma"": ""scale""}",
+multiclass_onehot,DecisionTree,0.61,0.5566666666666666,0.555900877579719,,0.5566666666666666,,"{""max_depth"": 16, ""min_samples_leaf"": 5}",
+multiclass_onehot,RandomForest,0.75,0.7066666666666667,0.7064446576485818,,0.7066666666666667,,"{""max_depth"": 12, ""n_estimators"": 60}",
+multiclass_onehot,Bagging,0.7166666666666667,0.7033333333333334,0.7029366201926314,,0.7033333333333335,,"{""max_samples"": 0.7, ""n_estimators"": 60}",
+multiclass_onehot,GradientBoosting,0.77,0.71,0.7080534024012627,,0.71,,"{""learning_rate"": 0.1, ""max_iter"": 120, ""max_leaf_nodes"": 15}",
+multiclass_onehot,CNN_SingleConv,0.7566666666666667,0.6966666666666667,0.6960784313725489,,0.6966666666666667,524867,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 20}",
+multiclass_onehot,CNN_MultiConv,0.73,0.69,0.6916902504386281,,0.6900000000000001,89379,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 17}",
+multiclass_onehot,CNN_Pool_BN,0.7666666666666667,0.73,0.7290346761431467,,0.73,89603,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 12}",
+multilabel,KNN,0.8933333333333333,0.91,0.9151967258917472,0.9455555555555556,,,"{""n_neighbors"": 7, ""weights"": ""uniform""}",0.47
+multilabel,SVM,0.8966666666666666,0.9066666666666666,0.9288537549407114,0.9533333333333334,,,"{""C"": 1, ""gamma"": ""scale""}",2.87
+multilabel,DecisionTree,0.6633333333333333,0.63,0.766662788442893,0.8477777777777777,,,"{""max_depth"": 8, ""min_samples_leaf"": 1}",10.89
+multilabel,RandomForest,0.8433333333333334,0.8466666666666667,0.8977392525858267,0.9355555555555556,,,"{""max_depth"": 12, ""n_estimators"": 120}",15.55
+multilabel,Bagging,0.8366666666666667,0.8233333333333334,0.8848052719234697,0.9277777777777778,,,"{""max_samples"": 0.7, ""n_estimators"": 60}",153.42
+multilabel,GradientBoosting,0.8733333333333333,0.8733333333333333,0.9141796661634604,0.9444444444444444,,,"{""learning_rate"": 0.1, ""max_iter"": 120, ""max_leaf_nodes"": 15}",36.73
+multilabel,CNN_SingleConv,0.8633333333333333,0.8533333333333334,0.8901847991832593,0.9266666666666666,,524966,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 13}",3.69
+multilabel,CNN_MultiConv,0.9,0.8866666666666667,0.9008929839151033,0.9344444444444444,,89574,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 19}",1.87
+multilabel,CNN_Pool_BN,0.92,0.93,0.9396215928125476,0.96,,89798,"{""lr"": 0.001, ""batch_size"": 64, ""epochs"": 20, ""best_epoch"": 14}",8.28

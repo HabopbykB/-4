@@ -1,0 +1,34 @@
+[
+  {
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 60,
+      "max_leaf_nodes": 15
+    },
+    "val_accuracy": 0.73
+  },
+  {
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 120,
+      "max_leaf_nodes": 15
+    },
+    "val_accuracy": 0.74
+  },
+  {
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 60,
+      "max_leaf_nodes": 15
+    },
+    "val_accuracy": 0.7466666666666667
+  },
+  {
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 120,
+      "max_leaf_nodes": 15
+    },
+    "val_accuracy": 0.7566666666666667
+  }
+]

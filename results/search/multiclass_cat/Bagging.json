@@ -1,0 +1,30 @@
+[
+  {
+    "params": {
+      "max_samples": 0.7,
+      "n_estimators": 30
+    },
+    "val_accuracy": 0.7166666666666667
+  },
+  {
+    "params": {
+      "max_samples": 0.7,
+      "n_estimators": 60
+    },
+    "val_accuracy": 0.7066666666666667
+  },
+  {
+    "params": {
+      "max_samples": 1.0,
+      "n_estimators": 30
+    },
+    "val_accuracy": 0.7066666666666667
+  },
+  {
+    "params": {
+      "max_samples": 1.0,
+      "n_estimators": 60
+    },
+    "val_accuracy": 0.7033333333333334
+  }
+]

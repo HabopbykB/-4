@@ -1,0 +1,30 @@
+[
+  {
+    "params": {
+      "C": 1,
+      "gamma": "scale"
+    },
+    "val_accuracy": 0.74
+  },
+  {
+    "params": {
+      "C": 1,
+      "gamma": 0.001
+    },
+    "val_accuracy": 0.7233333333333334
+  },
+  {
+    "params": {
+      "C": 10,
+      "gamma": "scale"
+    },
+    "val_accuracy": 0.7433333333333333
+  },
+  {
+    "params": {
+      "C": 10,
+      "gamma": 0.001
+    },
+    "val_accuracy": 0.75
+  }
+]

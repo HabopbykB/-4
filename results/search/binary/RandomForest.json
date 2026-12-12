@@ -1,0 +1,30 @@
+[
+  {
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 60
+    },
+    "val_accuracy": 0.7969
+  },
+  {
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 120
+    },
+    "val_accuracy": 0.8041
+  },
+  {
+    "params": {
+      "max_depth": null,
+      "n_estimators": 60
+    },
+    "val_accuracy": 0.7895
+  },
+  {
+    "params": {
+      "max_depth": null,
+      "n_estimators": 120
+    },
+    "val_accuracy": 0.798
+  }
+]

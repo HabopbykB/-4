@@ -1,0 +1,30 @@
+[
+  {
+    "params": {
+      "n_neighbors": 3,
+      "weights": "uniform"
+    },
+    "val_accuracy": 0.7486
+  },
+  {
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "val_accuracy": 0.7491
+  },
+  {
+    "params": {
+      "n_neighbors": 7,
+      "weights": "uniform"
+    },
+    "val_accuracy": 0.7816
+  },
+  {
+    "params": {
+      "n_neighbors": 7,
+      "weights": "distance"
+    },
+    "val_accuracy": 0.7818
+  }
+]

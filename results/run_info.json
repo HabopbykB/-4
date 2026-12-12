@@ -1,0 +1,50 @@
+{
+  "dataset": "CIFAR-100",
+  "quick": false,
+  "epochs": 20,
+  "device": "cpu",
+  "sizes": {
+    "multilabel": {
+      "train": 1200,
+      "validation": 300,
+      "test": 300,
+      "labels": [
+        "household_electrical_devices",
+        "large_natural_outdoor_scenes",
+        "non-insect_invertebrates",
+        "clock",
+        "plain",
+        "spider"
+      ]
+    },
+    "binary": {
+      "train": 4000,
+      "validation": 10000,
+      "test": 10000,
+      "labels": [
+        "other",
+        "fish"
+      ]
+    },
+    "multiclass_cat": {
+      "train": 1200,
+      "validation": 300,
+      "test": 300,
+      "labels": [
+        "ray",
+        "shark",
+        "trout"
+      ]
+    },
+    "multiclass_onehot": {
+      "train": 1200,
+      "validation": 300,
+      "test": 300,
+      "labels": [
+        "ray",
+        "shark",
+        "trout"
+      ]
+    }
+  }
+}

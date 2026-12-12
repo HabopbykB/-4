@@ -1,0 +1,44 @@
+[
+  {
+    "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 1
+    },
+    "val_accuracy": 0.63
+  },
+  {
+    "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "val_accuracy": 0.64
+  },
+  {
+    "params": {
+      "max_depth": 16,
+      "min_samples_leaf": 1
+    },
+    "val_accuracy": 0.61
+  },
+  {
+    "params": {
+      "max_depth": 16,
+      "min_samples_leaf": 5
+    },
+    "val_accuracy": 0.6233333333333333
+  },
+  {
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "val_accuracy": 0.61
+  },
+  {
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 5
+    },
+    "val_accuracy": 0.6233333333333333
+  }
+]
